@@ -1,7 +1,7 @@
 <?php
 
 $host = "localhost";
-$dbname = "ecommerce";
+$dbname = "shop";
 $user = "root";
 $password = "";
 
